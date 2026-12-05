@@ -12,9 +12,9 @@ Every pull request here is **unsafe on purpose**. They are fixtures for [SchemaP
 
 | Pull request | Service | What the migration does |
 | --- | --- | --- |
-| [#1](https://github.com/bagusardin25/schemapilot-demo-migrations/pull/1) | `checkout-api` | Adds a `NOT NULL` column, a `CHECK` constraint and a plain `CREATE INDEX` to the busy `orders` table |
-| [#2](https://github.com/bagusardin25/schemapilot-demo-migrations/pull/2) | `telemetry-core` | Adds four single-purpose indexes to the write-heavy `telemetry_events` table |
-| [#3](https://github.com/bagusardin25/schemapilot-demo-migrations/pull/3) | `ledger-service` | Changes `ledger_entries.amount` from `INTEGER` to `NUMERIC(18,2)` in place and adds a `CHECK` constraint |
+| [#1](https://github.com/bagusardin25/schemapilot-demo-migrations1/pull/1) | `checkout-api` | Adds a `NOT NULL` column, a `CHECK` constraint and a plain `CREATE INDEX` to the busy `orders` table |
+| [#2](https://github.com/bagusardin25/schemapilot-demo-migrations1/pull/2) | `telemetry-core` | Adds four single-purpose indexes to the write-heavy `telemetry_events` table |
+| [#3](https://github.com/bagusardin25/schemapilot-demo-migrations1/pull/3) | `ledger-service` | Changes `ledger_entries.amount` from `INTEGER` to `NUMERIC(18,2)` in place and adds a `CHECK` constraint |
 
 ## Layout
 
